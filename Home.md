@@ -1,0 +1,2 @@
+TOTALHORAS_SEMANAANTERIOR = 
+    CALCULATE(SUMX(VALUES(dCalendario[Date]);CALCULATE(SUM(TIMESHEET[Horas Gastas(Horas)]);DATEADD(dCalendario[Date];-7;DAY))))
